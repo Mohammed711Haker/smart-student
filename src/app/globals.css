@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-green-50: #e8f8ef;
+  --color-green-100: #d0f0e0;
+  --color-green-300: #5cc98e;
+  --color-green-400: #3aad73;
+  --color-green-500: #2d8a5c;
+  --color-green-600: #236b47;
+  --color-green-700: #1e5c3d;
+  --color-green-800: #1a4731;
+  --color-green-900: #0d2b1c;
+  --color-green-950: #0a1f14;
+  --color-gold: #c9a227;
+  --color-gold-light: #f0d080;
+}
+
+html {
+  font-family: var(--font-cairo), sans-serif;
+}
+
+body {
+  font-feature-settings: "ss01" 1;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-green-100);
+  border-radius: 999px;
+}

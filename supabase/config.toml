@@ -1,0 +1,27 @@
+[project]
+id = "smart-student"
+
+[db]
+port = 54322
+major_version = 15
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed/seed.sql"]
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage"]
+extra_search_path = ["public"]
+max_rows = 1000
+
+[storage]
+enabled = true
+file_size_limit = "10MiB"
+
+[auth]
+enabled = false
+# Auth is handled entirely by Clerk. Supabase Auth is disabled;
+# Clerk is wired in as a third-party JWT issuer instead
+# (Dashboard > Authentication > Sign In / Up > Add provider > Clerk).
